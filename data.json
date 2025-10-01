@@ -1,0 +1,35 @@
+{
+  "bot_token": "8262312212:AAGpVzhYgfAM98ZlHJAKbaHalZmsNBi7TCo",
+  "bot_admin": [
+    1180516234
+  ],
+  "rpc": "https://bsc-dataseed.binance.org/",
+  "deci": 18,
+  "block_url": "https://bscscan.com/tx/",
+  "reffer_bonus": 1,
+  "min_wd": 1e-9,
+  "bot_cur": "BNB",
+  "task": "*🚀 Subscribe To* [Ethereum Gems ](https://t.me/EthereumGems)\n\n*➡️ Subscribe To* [Bitcoin](https://t.me/BitcoinExplorers)\n\n*📢 Submit your Telegram username (eg: @yourname)*",
+  "task2": "*🚀 Follow Merlin* [Twitter Page ](https://x.com/projectmerlinio)\n\n*➡️ React, Comment & Share* [Fam Post](https://t.me/Airdrop_Fam/1111)\n\n*📢 Submit your twitter username:*",
+  "address": "*🏁 Submit Your Tregrity USD Wallet Address From Trust Wallet!*",
+  "welcome": "<b>✨ We are glad that you joined our </b><b><u>POLYDOGE Airdrop.</u> 🚀\n</b>\n<b>💰Pool: </b>500 CELO<b>\n💰Bonus: </b>0.001 (~0.01$) CELO<b>\n💰Refer: </b>0.0013 (~0.03$) CELO\n\n⚠️ <b>All tasks will be reviewed by our team, and if incomplete, the drop may not be awarded. So</b>, <b>you must complete all the task. </b>\n\n📢 <b><u>All Tasks Are Mandatory:</u></b>\n»<b> Join </b>@REV3LAnnouncements<b>\n» Join </b>@REV3LCommunity<b>\n» Join </b>@AirdropDominator<b>\n» Join </b>@AirdropAuditors\n\nℹ️ <b>After, Completing All Tasks Press on \"\"✅ Join Airdrop\"\"</b>&lt;b&gt;",
+  "bonus": 20000,
+  "check": [],
+  "but": [
+    [
+      "📊 Statistics",
+      "📤 Withdraw"
+    ],
+    [
+     "🔝 Leaderboard"
+     ]
+  ],
+  "payout": "@payouttestdiwbs",
+  "bot": true,
+  "bot_text": "Bot is <b>Turned Off</b>",
+  "broad_speed": 66.66666666666667,
+  "with_type": "auto-network",
+  "key": "0x0e83571fadf06f2110f579b644a33b6d7e9e52e2ba603afc66f6209806b7f9ea",
+  "contract": "0x04068DA6C83AFCFA0e13ba15A6696662335D5B75",
+  "address2": "0x68AFC07F5e77B034556775E9270FC2Ee84C70e7a"
+}
